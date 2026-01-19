@@ -2,93 +2,179 @@
 <html lang="es">
 <head>
     <meta charset="UTF-8">
-    <title>Eco-Metrópolis 2075</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eco-Metrópolis 2075 - Oficial</title>
     <style>
-        /* ESTO HACE QUE SE VEA COMO LA FOTO QUE QUERÍAS */
+        /* ESTILOS PARA LOGRAR EL DISEÑO DE LA FOTO */
+        :root {
+            --verde-fondo: #4a7744;
+            --verde-card: #88a685;
+            --verde-oscuro: #2d4d29;
+            --texto-amarillo: #d4f886;
+        }
+
         body {
+            background-color: var(--verde-fondo);
+            font-family: 'Segoe UI', Arial, sans-serif;
             margin: 0;
-            color: white;
-            font-family: 'Arial', sans-serif;
-            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), 
-                        url('https://images.unsplash.com/photo-1518005020951-eccb494ad742?auto=format&fit=crop&q=80&w=1920');
-            background-size: cover;
-            background-attachment: fixed;
-            line-height: 1.6;
+            padding: 0;
+            color: #1a3317;
+        }
+
+        header {
+            text-align: center;
+            padding: 40px 0;
+        }
+
+        h1 {
+            color: var(--texto-amarillo);
+            font-size: 3.5rem;
+            margin: 0;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.3);
         }
 
         nav {
-            background: rgba(0, 40, 0, 0.9);
-            padding: 15px;
-            position: fixed;
-            width: 100%;
-            top: 0;
-            text-align: center;
-            z-index: 1000;
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            padding: 20px;
+            background: rgba(0,0,0,0.1);
         }
 
         nav a {
-            color: #a8e063;
-            margin: 0 15px;
+            color: white;
             text-decoration: none;
             font-weight: bold;
+            font-size: 1.1rem;
         }
 
+        nav a:hover {
+            color: var(--texto-amarillo);
+            border-bottom: 2px solid var(--texto-amarillo);
+        }
+
+        /* CONTENEDOR DE TARJETAS (GRIDS) */
         .container {
-            padding: 100px 10% 20px;
-            text-align: center;
-        }
-
-        .section {
-            background: rgba(255, 255, 255, 0.1);
-            backdrop-filter: blur(10px);
-            border-radius: 20px;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
             padding: 40px;
-            margin: 40px 0;
-            border: 1px solid rgba(168, 224, 99, 0.3);
+            max-width: 1400px;
+            margin: 0 auto;
         }
 
-        img {
+        .card {
+            background-color: var(--verde-card);
+            border-radius: 20px;
+            padding: 20px;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+            display: flex;
+            flex-direction: column;
+            transition: transform 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+        }
+
+        .card h2 {
+            font-size: 1.5rem;
+            margin-top: 0;
+            color: #000;
+        }
+
+        .card p.prompt {
+            font-style: italic;
+            font-size: 0.85rem;
+            color: #222;
+            margin-bottom: 15px;
+            line-height: 1.2;
+        }
+
+        .card img {
             width: 100%;
-            max-width: 600px;
+            height: 250px;
+            object-fit: cover;
             border-radius: 15px;
-            margin: 20px 0;
-            box-shadow: 0 10px 20px rgba(0,0,0,0.5);
+            margin-top: auto;
         }
 
-        h1 { color: #a8e063; font-size: 3rem; }
+        /* SECCIÓN DE AUDIO */
+        .audio-section {
+            background: rgba(0,0,0,0.2);
+            margin: 40px;
+            padding: 30px;
+            border-radius: 20px;
+            text-align: center;
+            color: white;
+        }
+
+        audio {
+            width: 80%;
+            max-width: 600px;
+            margin-top: 15px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 40px;
+            color: var(--texto-amarillo);
+            font-weight: bold;
+        }
     </style>
 </head>
 <body>
 
-    <nav>
-        <a href="#inicio">Inicio</a>
-        <a href="#arquitectura">Arquitectura</a>
-        <a href="#transporte">Transporte</a>
-        <a href="#vida">Vida Social</a>
-    </nav>
+    <header>
+        <h1>Eco-Metrópolis 2075</h1>
+        <nav>
+            <a href="#inicio">Inicio</a>
+            <a href="#arquitectura">Arquitectura</a>
+            <a href="#transporte">Transporte</a>
+            <a href="#social">Vida Social</a>
+            <a href="#energia">Energía</a>
+        </nav>
+    </header>
+
+    <div class="audio-section">
+        <h3>Escucha la descripción del proyecto</h3>
+        <audio controls>
+            <source src="ElevenLabs_2025-12-22T23_07_22_Rachel_pre_sp110_s50_sb75_se10_b_m2 (1).mp3" type="audio/mpeg">
+            Tu navegador no soporta el audio.
+        </audio>
+    </div>
 
     <div class="container" id="inicio">
-        <h1>Eco-Metrópolis 2075</h1>
-        <p>La reunión de la naturaleza y la tecnología en una sinergia perfecta.</p>
         
-        <div class="section" id="arquitectura">
-            <h2>Arquitectura Biofílica</h2>
-            <p>Rascacielos orgánicos con jardines verticales y cascadas.</p>
-            <img src="https://images.unsplash.com/photo-1449156001931-82833da71300?q=80&w=800" alt="Arquitectura">
+        <div class="card" id="arquitectura">
+            <h2>1. Arquitectura Biofílica</h2>
+            <p class="prompt"><strong>Prompt:</strong> "Vista aérea en gran angular de un rascacielos biofílico, arquitectura orgánica inspirada en Antoni Gaudí, exuberantes jardines verticales con cascadas..."</p>
+            <img src="e3e34111-9cde-46d6-9f26-629642f26b95.png" alt="Arquitectura Biofílica">
         </div>
 
-        <div class="section" id="transporte">
-            <h2>Movilidad Fluida</h2>
-            <p>Vehículos maglev deslizándose sobre manglares tecnológicos.</p>
-            <img src="https://images.unsplash.com/photo-1519003300449-424ad040507b?q=80&w=800" alt="Transporte">
+        <div class="card" id="transporte">
+            <h2>2. Transporte (Fluidez)</h2>
+            <p class="prompt"><strong>Prompt:</strong> "Vehículo maglev transparente y aerodinámico deslizándose sobre un río, rodeado de manglares tecnológicos con raíces de fibra óptica..."</p>
+            <img src="ea00eaaf-b629-4048-abd8-58f29c9e00c4.png" alt="Transporte Maglev">
         </div>
 
-        <div class="section" id="vida">
-            <h2>Vida Social y Energía</h2>
-            <p>Energía solar transparente y espacios de encuentro humano nativos.</p>
-            <img src="https://images.unsplash.com/photo-1517457373958-b7bdd4587205?q=80&w=800" alt="Social">
+        <div class="card" id="social">
+            <h2>3. Vida Social y Utopía</h2>
+            <p class="prompt"><strong>Prompt:</strong> "Plaza pública utópica donde robots humanoides y humanos cultivan juntos un jardín, plantando árboles bioluminiscentes..."</p>
+            <img src="Gemini_Generated_Image_sj7b3ysj7b3ysj7b.png" alt="Vida Social">
         </div>
+
+        <div class="card" id="energia">
+            <h2>4. Energía (Fusión Natura)</h2>
+            <p class="prompt"><strong>Prompt:</strong> "Paneles solares gigantes con forma de delicados pétalos de flores en medio de un parque nacional prístino. Diseño de biomímesis..."</p>
+            <img src="77056b07-e584-4c73-8421-13c9cf133a69.png" alt="Energía Solar">
+        </div>
+
     </div>
+
+    <footer>
+        <p>Eco-Metrópolis 2075 - Innovación y Naturaleza</p>
+    </footer>
 
 </body>
 </html>
