@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Eco-Metrópolis 2075</title>
+    <style>
+        /* ESTO HACE QUE SE VEA COMO LA FOTO QUE QUERÍAS */
+        body {
+            margin: 0;
+            color: white;
+            font-family: 'Arial', sans-serif;
+            background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), 
+                        url('https://images.unsplash.com/photo-1518005020951-eccb494ad742?auto=format&fit=crop&q=80&w=1920');
+            background-size: cover;
+            background-attachment: fixed;
+            line-height: 1.6;
+        }
+
+        nav {
+            background: rgba(0, 40, 0, 0.9);
+            padding: 15px;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            text-align: center;
+            z-index: 1000;
+        }
+
+        nav a {
+            color: #a8e063;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        .container {
+            padding: 100px 10% 20px;
+            text-align: center;
+        }
+
+        .section {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border-radius: 20px;
+            padding: 40px;
+            margin: 40px 0;
+            border: 1px solid rgba(168, 224, 99, 0.3);
+        }
+
+        img {
+            width: 100%;
+            max-width: 600px;
+            border-radius: 15px;
+            margin: 20px 0;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.5);
+        }
+
+        h1 { color: #a8e063; font-size: 3rem; }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="#inicio">Inicio</a>
+        <a href="#arquitectura">Arquitectura</a>
+        <a href="#transporte">Transporte</a>
+        <a href="#vida">Vida Social</a>
+    </nav>
+
+    <div class="container" id="inicio">
+        <h1>Eco-Metrópolis 2075</h1>
+        <p>La reunión de la naturaleza y la tecnología en una sinergia perfecta.</p>
+        
+        <div class="section" id="arquitectura">
+            <h2>Arquitectura Biofílica</h2>
+            <p>Rascacielos orgánicos con jardines verticales y cascadas.</p>
+            <img src="https://images.unsplash.com/photo-1449156001931-82833da71300?q=80&w=800" alt="Arquitectura">
+        </div>
+
+        <div class="section" id="transporte">
+            <h2>Movilidad Fluida</h2>
+            <p>Vehículos maglev deslizándose sobre manglares tecnológicos.</p>
+            <img src="https://images.unsplash.com/photo-1519003300449-424ad040507b?q=80&w=800" alt="Transporte">
+        </div>
+
+        <div class="section" id="vida">
+            <h2>Vida Social y Energía</h2>
+            <p>Energía solar transparente y espacios de encuentro humano nativos.</p>
+            <img src="https://images.unsplash.com/photo-1517457373958-b7bdd4587205?q=80&w=800" alt="Social">
+        </div>
+    </div>
+
+</body>
+</html>
